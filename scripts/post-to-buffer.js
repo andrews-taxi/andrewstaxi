@@ -115,15 +115,16 @@ async function main() {
   //   metadata: { facebook: { type: 'post' } },
   // });
 
-  // Threads: active
-  await postToChannel(token, {
-    channelId: CHANNELS.threads,
-    label: 'Threads',
-    text: postText,
-    imageUrl,
-  });
+  // Threads: paused per user instruction
+  // await postToChannel(token, {
+  //   channelId: CHANNELS.threads,
+  //   label: 'Threads',
+  //   text: postText,
+  //   imageUrl,
+  // });
 
 
 }
 
-main().catch(e => console.error(e));
+// PAUSED: Commented out to stop Buffer API usage
+// main().catch(e => console.error(e));
